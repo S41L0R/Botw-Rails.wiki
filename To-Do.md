@@ -30,3 +30,4 @@ Solved:
 * ShadowMarth's bug
 
 Unsolved:
+* Kermit keeps eating the code.
